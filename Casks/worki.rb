@@ -1,8 +1,8 @@
 cask "worki" do
-  version "0.7.5"
-  sha256 "2612076753cbc1b085ae00590ab7d6f2e01e8c90eec2d86502aa193ee04fdca3"
+  version "0.8.2"
+  sha256 "ae1d1d9f1206ac07cff0d9ffbe3608372c0153940d1b4efa588199a5bcac3df6"
 
-  url "https://github.com/fischsil/worki/releases/download/v#{version}/worki_#{version}_universal.dmg"
+  url "https://github.com/fischsil/worki/releases/download/v#{version}/worki_#{version}_aarch64.dmg"
   name "worki"
   desc "Run coding agents in parallel, each in its own git worktree and sandbox"
   homepage "https://fischsil.github.io/worki/"
@@ -13,6 +13,7 @@ cask "worki" do
   end
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "worki.app"
