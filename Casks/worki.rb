@@ -1,6 +1,6 @@
 cask "worki" do
-  version "0.11.7"
-  sha256 "27a506f6df4f80827655f4801896c5f850779e7b5ca0ec369af020d3f59ac884"
+  version "0.11.8"
+  sha256 "7e6e9962ac370860cd00ca43aab415582cdaa41f88c9d8da03ba514e20734141"
 
   url "https://github.com/fischsil/worki/releases/download/v#{version}/worki_#{version}_aarch64.dmg"
   name "worki"
